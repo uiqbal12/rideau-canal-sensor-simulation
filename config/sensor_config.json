@@ -1,0 +1,35 @@
+{
+  "sendIntervalSeconds": 10,
+  "locations": [
+    {
+      "id": "dows-lake",
+      "name": "Dow's Lake",
+      "baselines": {
+        "iceThicknessCm": 32,
+        "surfaceTemperatureC": -4,
+        "snowAccumulationCm": 3,
+        "externalTemperatureC": -8
+      }
+    },
+    {
+      "id": "fifth-avenue",
+      "name": "Fifth Avenue",
+      "baselines": {
+        "iceThicknessCm": 28,
+        "surfaceTemperatureC": -3,
+        "snowAccumulationCm": 5,
+        "externalTemperatureC": -7
+      }
+    },
+    {
+      "id": "nac",
+      "name": "NAC",
+      "baselines": {
+        "iceThicknessCm": 35,
+        "surfaceTemperatureC": -5,
+        "snowAccumulationCm": 2,
+        "externalTemperatureC": -9
+      }
+    }
+  ]
+}
